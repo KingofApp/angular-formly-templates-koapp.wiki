@@ -5,7 +5,7 @@
 
 1. Crear una nueva release con GitFlow
 2. Actualizar en el fichero packages.json la versión del paquete
-3. Ejecutar por consola el comando `npm run build:prod`
+3. Ejecutar por consola el comando `npm run build`
 4. Hacer commit con los cambio y cerrar la release
 
 **En builder.kingofapp.com**
